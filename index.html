@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Bantaeng Digital Map</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom right, #ffd6e7, #ffffff);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1000px;
+      background: white;
+      border-radius: 25px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(255, 105, 180, 0.3);
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff4f9a;
+      margin-bottom: 15px;
+      font-size: 40px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #555;
+      margin-bottom: 35px;
+      font-size: 18px;
+    }
+
+    .map-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .location {
+      position: relative;
+      background: #ffeaf3;
+      border-radius: 20px;
+      padding: 25px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.4s;
+      overflow: hidden;
+      border: 2px solid #ffc1da;
+    }
+
+    .location:hover {
+      transform: translateY(-8px);
+      background: #ffd6e7;
+    }
+
+    .location h2 {
+      color: #ff2f7d;
+      font-size: 28px;
+    }
+
+    .info {
+      opacity: 0;
+      max-height: 0;
+      transition: 0.5s ease;
+      overflow: hidden;
+      margin-top: 15px;
+    }
+
+    .location:hover .info,
+    .location:active .info {
+      opacity: 1;
+      max-height: 500px;
+    }
+
+    .info img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      border: 3px solid white;
+    }
+
+    .info p {
+      color: #444;
+      font-size: 15px;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .info a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      background: #ff4f9a;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .info a:hover {
+      background: #ff1f78;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 28px;
+      }
+
+      .location h2 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>The Bantaeng Digital Map</h1>
+
+    <p class="subtitle">
+      Sentuh atau arahkan kursor ke nama lokasi untuk melihat foto dan informasi tersembunyi.
+    </p>
+
+    <div class="map-list">
+
+      <!-- SERUNI -->
+      <div class="location">
+        <h2>Seruni</h2>
+
+        <div class="info">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" alt="Seruni">
+
+          <p>
+            Seruni adalah salah satu tempat wisata menarik di Bantaeng yang memiliki pemandangan indah dan suasana yang sejuk.
+          </p>
+
+          <a href="https://maps.app.goo.gl/NwNPsKRXKtq2m9Xw9?g_st=aw" target="_blank">
+            Lihat Lokasi
+          </a>
+        </div>
+      </div>
+
+      <!-- EREMERASA -->
+      <div class="location">
+        <h2>Eremerasa</h2>
+
+        <div class="info">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop" alt="Eremerasa">
+
+          <p>
+            Eremerasa terkenal dengan alam pegunungan yang hijau, udara segar, dan pemandangan yang menenangkan.
+          </p>
+
+          <a href="https://maps.app.goo.gl/akvaNgrEfgxXhMMU8?g_st=aw" target="_blank">
+            Lihat Lokasi
+          </a>
+        </div>
+      </div>
+
+      <!-- LOKA -->
+      <div class="location">
+        <h2>Loka</h2>
+
+        <div class="info">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=1200&auto=format&fit=crop" alt="Loka">
+
+          <p>
+            Loka memiliki daya tarik wisata alam yang indah dengan suasana yang nyaman dan cocok untuk berlibur.
+          </p>
+
+          <a href="https://maps.app.goo.gl/aQMRtPBUDJdiP3gw5?g_st=aw" target="_blank">
+            Lihat Lokasi
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+            </html>
